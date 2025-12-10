@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Cache Mitaro",
+  "version": "1.0",
+  "description": "Cache Mitaro is a Chrome extension that displays cache-related response headers.",
+  "permissions": [
+    "webRequest",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "action": {},
+  "icons": {
+    "128": "dist/icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "dist/content.js"
+      ],
+      "css": [
+        "dist/content.css"
+      ]
+    }
+  ]
+}

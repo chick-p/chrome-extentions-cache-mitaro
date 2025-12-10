@@ -1,0 +1,16 @@
+body {
+  font-family: sans-serif;
+  width: 300px;
+}
+
+h1 {
+  font-size: 1.2em;
+}
+
+#headers p {
+  margin: 5px 0;
+}
+
+#headers p strong {
+  font-weight: bold;
+}
